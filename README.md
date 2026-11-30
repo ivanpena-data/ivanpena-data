@@ -16,7 +16,7 @@
 
 ## Executive Profile
 
-International Accounting & Finance undergraduate (**4th of 6 semesters completed · 4.5 / 5.0 Cumulative GPA**, Universidad de San Buenaventura) and certified **Foreign Trade Operations Technician (SENA · 4.5 / 5.0)** focused on turning financial statements and relational datasets into auditable, decision-ready insights.
+Associate Degree undergraduate in **International Accounting and Finance** (**4th of 6 semesters completed · 4.5 / 5.0 Cumulative GPA**, Universidad de San Buenaventura) and certified **Foreign Trade Operations Technician (SENA · 4.5 / 5.0)** focused on turning financial statements and relational datasets into auditable, decision-ready insights.
 
 - **Analytical Rigor:** **98th National Percentile in Mathematics** (ICFES Saber 11°, Level 4/4) and **Diamond Diploma — Top 100 Overall** (89th of 1,375) at the III International Mental Calculation Olympiad.
 - **Data Integrity First:** Built end-to-end pipelines across **ANSI SQL (PostgreSQL / SQLite)**, **Microsoft Excel**, and **Python (Pandas / Matplotlib / OpenPyXL)** with `$0.00` reconciliation parity and explicit multi-grain schema audits.
@@ -63,7 +63,7 @@ International Accounting & Finance undergraduate (**4th of 6 semesters completed
 
 ### Education
 - **Universidad de San Buenaventura** *(Bogotá, Colombia · 2025 – Expected 2027)*  
-  *Technology in International Accounting & Finance* — 4th of 6 semesters completed · **Cumulative GPA: 4.5 / 5.0** (`4.499` weighted)
+  *Associate Degree (Tecnología) in International Accounting and Finance* — 4th of 6 semesters completed · **Cumulative GPA: 4.5 / 5.0** (`4.499` weighted)
 - **National Learning Service (SENA)** *(Bogotá, Colombia · 2024)*  
   *Certified Technician in Foreign Trade Operations* (2,208 certified hours) · **GPA: 4.5 / 5.0**
 
