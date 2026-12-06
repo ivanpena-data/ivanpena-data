@@ -68,7 +68,7 @@ Associate Degree undergraduate in **International Accounting and Finance** (**4t
   *Certified Technician in Foreign Trade Operations* (2,208 certified hours) · **GPA: 4.5 / 5.0**
 
 ### Verified Certifications & Distinctions
-- **SQL Career Track — 5 Completed Certificates *(DataCamp, Oct–Nov 2026)*:** *PostgreSQL Summary Stats and Window Functions* (`Nov 2026`), *Data Manipulation in SQL* (`Nov 2026`), *Joining Data in SQL* (`Nov 2026`), *Intermediate SQL* (`Oct 2026`), and *Introduction to SQL* (`Oct 2026`).
+- **SQL Career Track — 6 Completed Certificates *(DataCamp, Oct–Dec 2026)*:** *Functions for Manipulating Data in PostgreSQL* (`Dec 2026`), *PostgreSQL Summary Stats and Window Functions* (`Nov 2026`), *Data Manipulation in SQL* (`Nov 2026`), *Joining Data in SQL* (`Nov 2026`), *Intermediate SQL* (`Oct 2026`), and *Introduction to SQL* (`Oct 2026`).
 - **Responsible Prompting: Maximize AI in Your Business** — Santander Open Academy / Microsoft & Founderz *(Apr 2026)*.
 - **EF SET English Certificate** — **B1 Intermediate** (`49/100`), with **B2 Upper-Intermediate in Listening (`59/100`) & Speaking (`53/100`)** · [Verify Credential](https://cert.efset.org/e53E42).
 - **98th National Percentile in Mathematics** *(Level 4/4 Maximum)* & **91st Overall Percentile** — ICFES Saber 11° National Standardized Exam *(2024)*.
