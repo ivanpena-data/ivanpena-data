@@ -19,7 +19,7 @@
 Associate Degree undergraduate in **International Accounting and Finance** (**4th of 6 semesters completed · 4.5 / 5.0 Cumulative GPA**, Universidad de San Buenaventura) and certified **Foreign Trade Operations Technician (SENA · 4.5 / 5.0)** focused on turning financial statements and relational datasets into auditable, decision-ready insights.
 
 - **Analytical Rigor:** **98th National Percentile in Mathematics** (ICFES Saber 11°, Level 4/4) and **Diamond Diploma — Top 100 Overall** (89th of 1,375) at the III International Mental Calculation Olympiad.
-- **Data Integrity First:** Built end-to-end pipelines across **ANSI SQL (PostgreSQL / SQLite)**, **Microsoft Excel**, and **Python (Pandas / Matplotlib / OpenPyXL)** with `$0.00` reconciliation parity and explicit multi-grain schema audits.
+- **Data Integrity First:** Built end-to-end pipelines across **ANSI SQL (PostgreSQL / SQLite)**, **Microsoft Excel**, and **Python (Pandas / Plotly / Streamlit / SciPy)** with `$0.00` reconciliation parity and explicit multi-grain schema audits.
 - **Applied Research & Delivery:** **Official Research Speaker** at *Expo San Buena 2026-2*, deploying a live behavioral finance web platform backed by PostgreSQL (Supabase).
 
 ---
@@ -29,11 +29,7 @@ Associate Degree undergraduate in **International Accounting and Finance** (**4t
 | Project | Domain & Stack | Key Analytical & Engineering Highlights | Link |
 | :--- | :--- | :--- | :---: |
 | **Amazon India E-Commerce Analytics (1M Orders)** | Data & Commercial Analytics · `PostgreSQL` `SQL` `Excel` `Power Query (M)` `Pivot Tables` | Audited **1,000,000 transactions** (`603,815` unique users, `2024–2026`), validated **INR (`₹`) currency** forensically, and built a **PostgreSQL pipeline** (`CTEs`, Window Functions, `32,412`-row lossless view) feeding a **dynamic Excel Executive Dashboard** with **Power Query**, weighted **Calculated Fields**, slicers, and a **Region × Category return heatmap** (**₹9,938.88M** gross / **₹8,815.02M** net, **81.59% Pareto**, **+1.5 pp** South India return gap). | [Repository](https://github.com/ivanpena-data/amazon-india-ecommerce-analytics) |
-| **Apple Inc. (AAPL) 45-Year Financial & Market Analysis (1980–2026)** | Financial Analytics · `Python` `Pandas` `ANSI SQL` `SQLite` `Excel` `OpenPyXL` `Jupyter` | Audited **11,370 trading days** & **8 FY 10-K segment filings** (FY2018–FY2025). Resolved a **4x–250x 1:N revenue fan-out trap** and USD volatility bias via multi-grain ETL (`$0.00` reconciliation variance). Includes **3 DDL schemas, 15 verified SQL queries** (CTEs & window functions), and a **5-tab dynamic Excel dashboard** (840 live formulas). | [Repository](https://github.com/ivanpena-data/apple-financial-analysis) |
-| **Almacenes Éxito Inversiones S.A.S. — Financial, SWOT & Strategic Analysis (2024–2025)** | Corporate Finance (IFRS/NIIF) · `Excel` `LaTeX (XeLaTeX)` | Modeled FY2024–FY2025 statements in a **6-sheet, 435-formula Excel workbook** (`$0` BS diff) paired with a **25-page Spanish XeLaTeX report** and 11 charts. Quantified **`GAO = 2.28x`**, **`67.07%` ROE**, weighted SWOT, and a **`4.25/5.00`** multicriteria CCP hedging decision, plus a **Technical Audit Note** on SIIS *Miles de COP* scale & `CIIU 6420`/`6399` registry context. | [Repository](https://github.com/ivanpena-data/almacenes-exito-financial-analysis) |
 | **NeuroFinanzas — Behavioral Finance Platform** | Behavioral Finance · `Node.js` `PostgreSQL (Supabase)` `SQLite` `Render` | Full-stack web application enabling real-time financial profiling via QR access. Operationalizes **Russell's Circumplex Model of Affect (1980)** to quantify unplanned micro-spending (*gasto hormiga*) through the Emotional Spending Index (IGE), Regret Cost (CA), and OLS regression. Presented at **Expo San Buena 2026-2**. | [Repo](https://github.com/ivanpena-data/neurofinanzas-gasto-hormiga-USB) · [Demo](https://neurofinanzas-gasto-hormiga-usb.onrender.com/) |
-| **Student Mental Health Cohort Analytics** | Cohort Analytics · `PostgreSQL` `SQL` `DataCamp DataLab` | Relational SQL cohort study evaluating how length of stay relates to standardized psychometric indices (**PHQ-9**, **SCS**, **AS**) among international students, monitoring sample sizes to guide institutional resource allocation. | [Repository](https://github.com/ivanpena-data/student-mental-health-analytics) |
-| **Guided Learning Agent (Tutor LOS)** | AI Prompt Architecture · `TypeScript` `Node.js` `CLI` *(AI-assisted)* | Portable Socratic AI tutor and CLI (`gla`) installable across 5 developer platforms (Codebuff, Claude Code, Codex CLI, OpenCode, Cursor), built around deliberate practice, active recall, and measurable learning deliverables. | [Repository](https://github.com/ivanpena-data/guided-learning-agent) |
 
 ---
 
@@ -46,15 +42,17 @@ Associate Degree undergraduate in **International Accounting and Finance** (**4t
   <img src="https://img.shields.io/badge/Microsoft%20Excel-0F2C59?style=flat-square" alt="Microsoft Excel" />
   <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Plotly-1E293B?style=flat-square&logo=plotly&logoColor=white" alt="Plotly" />
+  <img src="https://img.shields.io/badge/Streamlit-1E293B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Jupyter-334155?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/LaTeX-334155?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
   <img src="https://img.shields.io/badge/Git%20%26%20GitHub-334155?style=flat-square&logo=git&logoColor=white" alt="Git and GitHub" />
 </p>
 
 - **SQL & Relational Databases *(Intermediate–Advanced)*:** PostgreSQL, SQLite, Supabase — CTEs, Window Functions (`OVER`, `PARTITION BY`, `LAG`, `LEAD`, `RANK`, `DENSE_RANK`, `FIRST_VALUE`), multi-table joins, subqueries, aggregations, DDL design, and data-quality audits.
-- **Microsoft Excel *(Intermediate)*:** Dynamic dashboards, Power Query (M), Pivot Tables, weighted Calculated Fields, Slicers, conditional heatmaps, `SUMIFS` / `AVERAGEIFS` / `COUNTIFS`, `INDEX/MATCH`, `XLOOKUP` / `VLOOKUP`, financial reconciliation, and reproducible workbook generation with `OpenPyXL`.
+- **Microsoft Excel *(Intermediate)*:** Dynamic dashboards, Power Query (M), Pivot Tables, weighted Calculated Fields, Slicers, conditional heatmaps, `SUMIFS` / `AVERAGEIFS` / `COUNTIFS`, `INDEX/MATCH`, `XLOOKUP` / `VLOOKUP`, and financial reconciliation.
 - **Finance, Accounting & Foreign Trade:** Financial statement reading and analysis (Balance Sheet, Income Statement), vertical/horizontal & ratio analysis (liquidity, profitability, leverage), weighted SWOT & multicriteria decision modeling, financial mathematics, operating cost calculation, IFRS (NIIF) fundamentals, double-entry bookkeeping, basic Siigo, customs/import-export operations, and executive financial reporting in LaTeX (XeLaTeX).
-- **Python & Data Analysis *(Foundational / Applied)*:** `Pandas`, `Matplotlib`, `OpenPyXL`, Jupyter Notebook — exploratory data analysis (EDA), deterministic ETL pipelines, statistical testing, and chart automation.
+- **Python & Data Analysis *(Foundational / Applied)*:** `Pandas`, `Plotly`, `Streamlit`, `Matplotlib`, `SciPy`, `pytest`, Jupyter Notebook — exploratory data analysis (EDA), modular deterministic ETL pipelines, interactive dashboards, statistical testing, and automated QA.
 - **Generative AI & Automation:** Business prompt engineering, AI-assisted analytical workflows, and cloud/web deployment (Supabase, Render).
 
 ---
